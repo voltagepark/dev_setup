@@ -1,0 +1,12 @@
+# macOS files
+.DS_Store
+
+# Ansible artifacts
+*.retry
+
+# Logs
+*.log
+
+# Python cache (if used later)
+__pycache__/
+*.pyc
